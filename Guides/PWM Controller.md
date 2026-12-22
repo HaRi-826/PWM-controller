@@ -6,7 +6,7 @@ PWM is a technique through which we control the output of a certain device by co
 
 When the signal is switched on and off at high speeds the average power delivered to the load will depend on how much time the device stays on in duty cycle (or a single period)`
 
-![[Screenshot_2026-12-22_10-16-37.png]]
+![pwm](images/pwm.png)
 
 **What is a pwm controller and what are we trying to do here?**
 
