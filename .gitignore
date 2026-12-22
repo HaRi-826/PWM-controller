@@ -1,0 +1,38 @@
+
+# Simulation outputs
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.wlf
+*.ghw
+
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Linux system files
+.DS_Store
+Thumbs.db
+
+# Tool-generated logs
+*.log
+
