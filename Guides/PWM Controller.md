@@ -43,7 +43,7 @@ Thus the value mapping will be as follows
 
 This causes a problem, 
 
-**How will we access the maximum value? i.e. How will we get a state where the entire duty cycle remains high?
+**How will we access the maximum value? i.e. How will we get a state where the entire duty cycle remains high?**
 
 For this we explicitly define a case where 
 
